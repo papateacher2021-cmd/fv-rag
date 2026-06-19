@@ -1,0 +1,17 @@
+streamlit
+langchain
+langchain-google-genai>=1.0.7
+google-generativeai>=0.5.2
+langchain-community
+chromadb
+pydantic==1.10.13
+pysqlite3-binary
+langchain-huggingface
+langchain-chroma
+pypdf
+sentence-transformers
+torch
+torchvision
+scikit-learn
+plotly
+pandas
